@@ -1,0 +1,13 @@
+name = "NBrainClinical"
+uuid = "7a4e8c92-3b1d-4e5a-9f12-202612060001"
+authors = ["Nadeem Mohamed Badr El-Din <nadeem@nbra.in>"]
+version = "1.0.0"
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

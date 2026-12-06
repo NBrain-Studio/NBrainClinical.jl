@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use NBrainClinical.jl in research or production systems, please cite it as below."
+type: software
+title: "NBrainClinical.jl: Scientific Julia Package for Clinical AI & Orthodontics"
+abstract: "Julia 1.10 package implementing Float64 cephalometric geometry, clinical calibration metrics, and UAE Emirates ID validation."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/NBrainClinical.jl"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "julia"
+  - "scientific-computing"
+  - "medical-ai"
+  - "cephalometrics"
+  - "auroc"
+  - "nbrain"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"
